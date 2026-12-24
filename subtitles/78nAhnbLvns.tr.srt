@@ -1,0 +1,465 @@
+1
+00:00:00,300 --> 00:00:05,360
+Star Citizen'da kara araçları her
+zaman ilgi çekici bir fikir oldu,
+
+2
+00:00:05,400 --> 00:00:08,100
+ama gerçek potansiyeline hiç ulaşamadı.
+
+3
+00:00:08,200 --> 00:00:10,359
+Yaşayan, nefes alan bir evrenimiz var
+
+4
+00:00:10,399 --> 00:00:17,259
+ve o güzel gezegenleri kara araçlarıyla
+keşfedip yerden deneyimlemenizi istiyoruz.
+
+5
+00:00:17,299 --> 00:00:20,399
+Bir gezegenin üzerinden hızla uçmak başka,
+
+6
+00:00:20,600 --> 00:00:25,600
+yerde, tüm bitki ve hayvan
+varlığıyla iç içe olmak bambaşka.
+
+7
+00:00:26,500 --> 00:00:30,100
+5.0'da tüm araçlar için kara
+aracı deneyimini iyileştiriyoruz
+
+8
+00:00:30,399 --> 00:00:35,000
+ve Nyx I'deki deneyimlere özel olarak
+tasarlanmış iki yeni araç ekliyoruz.
+
+9
+00:00:47,200 --> 00:00:51,800
+5.0'da araç deneyimini iki
+ana yoldan iyileştiriyoruz.
+
+10
+00:00:52,099 --> 00:00:55,399
+İlki, tüm kara araçlarını yeniden ayarladık,
+
+11
+00:00:55,500 --> 00:00:58,100
+böylece bugünkü araziye daha uygunlar.
+
+12
+00:00:58,799 --> 00:01:02,460
+Araçların toplam kütlesini
+iyileştirdik, onları biraz hafiflettik,
+
+13
+00:01:02,500 --> 00:01:06,699
+daha iyi hissettirmeleri için bazı
+kütle yerleşimlerini düzelttik.
+
+14
+00:01:07,000 --> 00:01:10,960
+Özellikle süspansiyonu biraz
+elden geçirdik, artık daha sert.
+
+15
+00:01:11,000 --> 00:01:14,100
+Yerde daha iyi tepki vermeleri gerekiyor.
+
+16
+00:01:15,500 --> 00:01:19,100
+Bunun üstüne, düşük hızdaki
+genel dengeyi de iyileştirdik.
+
+17
+00:01:19,140 --> 00:01:20,860
+Artık yol tutuş biraz daha yüksek,
+
+18
+00:01:20,900 --> 00:01:24,360
+yani eskisi kadar kaymayacaksınız.
+
+19
+00:01:24,400 --> 00:01:29,400
+Çünkü yarış arabası olmayan bir araçta
+sonsuz güç olmaması daha mantıklı, değil mi?
+
+20
+00:01:29,699 --> 00:01:32,052
+Artık arazide çok daha iyi yol alıyorlar
+
+21
+00:01:32,099 --> 00:01:34,799
+ve daha inandırıcı bir sürüşleri var.
+
+22
+00:01:36,500 --> 00:01:40,100
+İkinci yol ise Planet
+Tech nesne dağıtım sistemi
+
+23
+00:01:40,300 --> 00:01:42,500
+ve Starchitect konum sistemi.
+
+24
+00:01:42,700 --> 00:01:45,159
+Planet Tech tarafında
+kaya dağıtım sistemi yeni.
+
+25
+00:01:45,199 --> 00:01:51,699
+Kayaları ve diğer nesneleri gezegenlere
+çok daha gerçekçi biçimde dağıtıyor.
+
+26
+00:01:52,000 --> 00:01:57,299
+Böylece yüzeye rastgele serpilmiş gibi
+değil, daha inandırıcı bir ortam oluşuyor.
+
+27
+00:01:57,339 --> 00:01:59,960
+Dağılım gerçek hayattaki
+kurallara dayandığı için
+
+28
+00:02:00,000 --> 00:02:04,152
+geçmek istediğiniz ve kaçınmak
+istediğiniz yerleri fark etmek daha kolay.
+
+29
+00:02:04,192 --> 00:02:07,652
+Yine de kayalara çarparsanız,
+büyüklerle elbette çarpışırsınız.
+
+30
+00:02:07,692 --> 00:02:12,452
+Ama yüksek hızda giderken pek
+göremediğiniz o can sıkıcı küçük kayalara
+
+31
+00:02:12,492 --> 00:02:14,392
+artık çarpmayacaksınız.
+
+32
+00:02:14,492 --> 00:02:18,052
+Üzerlerinden geçip
+yolunuza devam edeceksiniz,
+
+33
+00:02:18,092 --> 00:02:22,592
+motorumuzda zaman zaman yaşanan
+çılgın fizik tepkileri olmadan.
+
+34
+00:02:25,192 --> 00:02:26,368
+İnanılmaz, değil mi?
+
+35
+00:02:28,092 --> 00:02:30,652
+Bitki örtüsünün daha yoğun
+olduğu bazı biome'larda
+
+36
+00:02:30,692 --> 00:02:34,992
+gemilerinizi hedefin yakınına indirmek
+çok zor, hatta imkânsız olabilir.
+
+37
+00:02:35,492 --> 00:02:37,752
+Bu da kara araçlarına yeniden hayat veriyor:
+
+38
+00:02:37,792 --> 00:02:42,492
+Geminizi uzağa park edip
+hedefinize araçla gidebilirsiniz.
+
+39
+00:02:43,592 --> 00:02:46,452
+Bu, özellikle çekişmeli bölgelerde önemli.
+
+40
+00:02:46,492 --> 00:02:48,452
+Oralarda ciddi bir anti-air varlığı var
+
+41
+00:02:48,492 --> 00:02:51,592
+ve uzay geminizi yaklaştırmak çok zor.
+
+42
+00:02:51,892 --> 00:02:56,292
+Çoğu zaman gemiyi AA menzilinin
+dışına indirip araçla girmek daha iyi.
+
+43
+00:02:57,092 --> 00:02:59,752
+Bu deneyimde hâlâ iyileştirmek
+istediğimiz şeyler var.
+
+44
+00:02:59,792 --> 00:03:00,752
+Kusursuz değil.
+
+45
+00:03:00,792 --> 00:03:05,152
+Nesnelere çarpınca ortaya çıkan bazı
+tuhaflıkları gidermek istiyoruz,
+
+46
+00:03:05,192 --> 00:03:07,452
+bunun üzerinde çalışmaya devam edeceğiz.
+
+47
+00:03:07,492 --> 00:03:10,952
+Ama hem şirket içinde hem de PTU'da
+yaptığımız kapsamlı testlerde
+
+48
+00:03:10,992 --> 00:03:13,992
+umut verici görünüyor ve
+geldiği noktadan memnunuz.
+
+49
+00:03:14,492 --> 00:03:17,786
+Bu da bizi 5.0 ile eklediğimiz
+iki yeni araca getiriyor.
+
+50
+00:03:18,592 --> 00:03:22,092
+İlki Greycat MFC, yani
+Mobile Fabrication Center.
+
+51
+00:03:22,392 --> 00:03:27,992
+MFC, Greycat'in MXC şasisi üzerindeki
+kara aracı serisinin üçüncüsü.
+
+52
+00:03:28,092 --> 00:03:30,892
+Aracın arkasına bir item fabricator ekliyor.
+
+53
+00:03:31,092 --> 00:03:36,692
+Bu size evrenimizi keşfedip
+contract'larınızı yaparken
+
+54
+00:03:37,092 --> 00:03:39,892
+bu işlevi yanınızda taşıma fırsatı veriyor.
+
+55
+00:03:40,192 --> 00:03:45,692
+Bu, eşyaları yerinde üretmek veya sökmek
+istediğiniz görevlerde çok önemli.
+
+56
+00:03:45,732 --> 00:03:49,152
+İleride bir şeyleri hemen orada
+üretmeniz gereken görevler de olacak,
+
+57
+00:03:49,192 --> 00:03:51,292
+yoksa o fırsatı kaçıracaksınız.
+
+58
+00:03:51,592 --> 00:03:55,692
+Sürüşü, kardeşleri MTC
+ve MDC'ye çok benziyor.
+
+59
+00:03:55,892 --> 00:03:58,992
+Çok sağlam, güvenilir, dört çeker bir araç.
+
+60
+00:03:59,032 --> 00:04:00,352
+Tam amacına uygun yapılmış.
+
+61
+00:04:00,392 --> 00:04:04,404
+Fazla süsü yok, ama yine de oldukça
+rafine ve üst sınıf hissettiriyor.
+
+62
+00:04:04,444 --> 00:04:09,254
+Ailenin bir varyantı olduğu için MTC ve
+MDC'nin tüm paint'leri MFC'de de çalışacak,
+
+63
+00:04:09,294 --> 00:04:12,094
+MFC'nin yeni paint'leri
+de onlarda çalışacak.
+
+64
+00:04:13,294 --> 00:04:17,754
+Testlerde üçlünün tamamını Nyx
+I'de bir arada görmek çok güzeldi.
+
+65
+00:04:17,794 --> 00:04:21,154
+Her biri farklı bir rol
+üstlenip uyum içinde çalışıyor.
+
+66
+00:04:21,194 --> 00:04:23,194
+MDC bir yerleri savunuyor,
+
+67
+00:04:23,594 --> 00:04:25,594
+MTC asker taşıyor,
+
+68
+00:04:25,794 --> 00:04:27,794
+MFC de bir şeyler üretiyor.
+
+69
+00:04:32,494 --> 00:04:37,094
+Anvil Auxilia, Anvil'in HM6
+şasisinin yeni bir varyantı.
+
+70
+00:04:37,134 --> 00:04:41,254
+Bu araçları tanıyorsanız, eskiden
+adlarının Atlas serisi olduğunu bilirsiniz.
+
+71
+00:04:41,294 --> 00:04:47,094
+Ama Argo ATLS powersuit serisiyle karıştığı
+için adını HM6 olarak değiştirdik.
+
+72
+00:04:47,594 --> 00:04:49,794
+Bu onları resmen aynı aile yapıyor,
+
+73
+00:04:49,994 --> 00:04:54,194
+dolayısıyla bu araçların paint'leri
+artık birbirinde kullanılabiliyor.
+
+74
+00:04:54,894 --> 00:04:58,454
+HM6 serisinin diğer araçları
+daha çok saldırı odaklı.
+
+75
+00:04:58,494 --> 00:05:02,694
+Çatışmaya silah, füze ya da
+bir sürü asker taşıyorlar.
+
+76
+00:05:03,094 --> 00:05:05,494
+Auxilia ise daha çok utility odaklı.
+
+77
+00:05:06,394 --> 00:05:12,794
+HM6 şasisine bir Tier 2 medbed
+ve bir item fabricator ekliyor.
+
+78
+00:05:14,694 --> 00:05:17,341
+Auxilia, Tier 2 medbed'i
+olan ilk kara aracı.
+
+79
+00:05:17,794 --> 00:05:20,654
+Önceden tek seçenek, Tier
+3 olan Ursa Medivac'tı.
+
+80
+00:05:20,694 --> 00:05:25,194
+Yani bu, karadaki medical bed
+olanaklarında bir sonraki adım.
+
+81
+00:05:26,094 --> 00:05:28,894
+Onu bir yerin yüzeyine indirdikten sonra
+
+82
+00:05:29,194 --> 00:05:31,488
+içinde epey uzun süre yaşayabilirsiniz.
+
+83
+00:05:32,094 --> 00:05:34,454
+Çok büyük bir kara aracı.
+
+84
+00:05:34,494 --> 00:05:35,454
+Çok baskın duruyor.
+
+85
+00:05:35,494 --> 00:05:38,594
+Tekerlekleri sizi her yere
+götürmek için yapılmış
+
+86
+00:05:38,794 --> 00:05:40,494
+ve agresif bir havası var.
+
+87
+00:05:42,594 --> 00:05:45,418
+Görür görmez işinin ciddi
+olduğunu anlıyorsunuz.
+
+88
+00:05:45,894 --> 00:05:49,659
+İşte 5.0'daki yeni kara araçları
+ve araç iyileştirmeleri bunlar.
+
+89
+00:05:49,994 --> 00:05:53,654
+Geliştirmek istediğimiz şeyler hâlâ
+var, ama bu adımdan çok memnunuz.
+
+90
+00:05:53,694 --> 00:05:56,054
+Yalnız bir uyarı: Bu kaydı yaptığımız sırada
+
+91
+00:05:56,094 --> 00:05:58,494
+Nyx I'deki spawn konumları çok sınırlı.
+
+92
+00:05:58,794 --> 00:06:02,954
+Yani bu araçları yüzeye bir şekilde
+taşımanız gerektiğini unutmayın.
+
+93
+00:06:02,994 --> 00:06:05,288
+Bunu yapabilen çok çeşitli gemiler var.
+
+94
+00:06:05,795 --> 00:06:07,755
+Kara araçlarının geleceğine gelince,
+
+95
+00:06:07,795 --> 00:06:10,207
+bakalım Ben bir bilgi paylaşmak ister mi.
+
+96
+00:06:10,595 --> 00:06:12,055
+Size bir concept gösterebilirim.
+
+97
+00:06:12,095 --> 00:06:14,655
+Gelmesine daha var, ama
+isterseniz bir bakabiliriz.
+
+98
+00:06:14,695 --> 00:06:16,795
+- Tamam.
+- Pekâlâ, şuna bakalım.
+
+99
+00:06:19,695 --> 00:06:22,295
+Evet, bu sadece... Sadece ufak bir şey.
+
+100
+00:06:22,695 --> 00:06:24,166
+Peki arkadaki büyük olan?
+
+101
+00:06:25,195 --> 00:06:26,595
+Sadece ufak bir şey.
+
+102
+00:06:27,795 --> 00:06:28,795
+Denedim.

@@ -1,0 +1,312 @@
+1
+00:00:00,419 --> 00:00:03,780
+M50'nin Star Citizen'da
+ilginç bir geçmişi var.
+
+2
+00:00:03,900 --> 00:00:08,300
+Gemi olarak her türden geri bildirim aldı.
+
+3
+00:00:08,340 --> 00:00:14,419
+Racer oldu, interceptor oldu, Arena
+Commander'ın en iyi gemilerinden biri oldu.
+
+4
+00:00:14,800 --> 00:00:16,739
+Nerf'lendi, buff'landı,
+
+5
+00:00:16,780 --> 00:00:23,059
+şimdiyse oyun genelinde öncelikle
+bir racer olarak yerine oturdu.
+
+6
+00:00:23,500 --> 00:00:25,940
+M50'ye el atmayalı epey olmuştu
+
+7
+00:00:26,379 --> 00:00:29,939
+ve bugünkü konumu bir boşluk bıraktı:
+
+8
+00:00:29,979 --> 00:00:34,219
+İnsanlar yarış arabası estetiğinde,
+
+9
+00:00:34,259 --> 00:00:38,435
+ama light fighter ve interceptor
+alanında da iş gören bir gemi istiyor.
+
+10
+00:00:38,740 --> 00:00:43,446
+Squadron 42'de, M50'den esinlenen, silahları
+güçlendirilmiş bir interceptor var.
+
+11
+00:00:43,519 --> 00:00:46,219
+Squadron 42 gelecek yıl
+çıkmaya hazırlanırken,
+
+12
+00:00:46,259 --> 00:00:49,500
+bu gemiyi persistent universe'e
+getirmekten gurur duyuyoruz:
+
+13
+00:00:49,540 --> 00:00:50,660
+Origin M60.
+
+14
+00:00:59,400 --> 00:01:01,660
+Origin M60 özünde bir light fighter,
+
+15
+00:01:01,740 --> 00:01:03,540
+ama interceptor gibi ayarlanmış.
+
+16
+00:01:03,580 --> 00:01:06,900
+Mesafeyi kapatıp hasar verip kaçmakta iyi,
+
+17
+00:01:07,059 --> 00:01:10,180
+yakında oyalanıp çatışmakta değil.
+
+18
+00:01:11,759 --> 00:01:13,419
+Görünüşü tam bir yarış arabası.
+
+19
+00:01:13,459 --> 00:01:16,900
+Oyundaki hangi gemilerden
+ilham aldığı belli oluyor.
+
+20
+00:01:17,180 --> 00:01:20,419
+Önde pürüzsüz, zarif hatlarla
+
+21
+00:01:20,660 --> 00:01:23,979
+arkada tamamen işe odaklı bir
+tasarımı çok güzel birleştiriyor.
+
+22
+00:01:24,019 --> 00:01:26,419
+Üzerinde bir sürü havalı detay var.
+
+23
+00:01:26,459 --> 00:01:30,150
+Canard'lar, kanatlar, bir sürü
+güzel küçük kanat profili,
+
+24
+00:01:30,940 --> 00:01:35,260
+özellikle base livery'de geminin her
+yanına yapıştırılmış sponsor çıkartmaları.
+
+25
+00:01:35,300 --> 00:01:37,460
+Ve gerçekten çok hızlı görünüyor.
+
+26
+00:01:42,900 --> 00:01:48,900
+M60, tüm PU'da hızı sevenler
+için en iyi platform.
+
+27
+00:01:49,039 --> 00:01:50,820
+Bunu sana pazarlama mı söyletti?
+
+28
+00:01:50,860 --> 00:01:52,979
+Hayır, rakamlar söylüyor.
+
+29
+00:01:55,660 --> 00:01:58,660
+Kokpitte de yine bir
+racer'dan ilham almak istedik.
+
+30
+00:01:58,739 --> 00:02:01,292
+Kontroller etrafını sarıyor
+
+31
+00:02:01,332 --> 00:02:06,292
+ve tüm ana etkileşim noktalarını bacaklarının
+arasındaki orta konsola yerleştirdik.
+
+32
+00:02:06,332 --> 00:02:08,332
+Yani her şeye kolayca erişiyorsun.
+
+33
+00:02:09,332 --> 00:02:12,052
+Her şey elinin altında,
+
+34
+00:02:12,092 --> 00:02:14,812
+hepsi kas hafızana yerleşebilir.
+
+35
+00:02:15,012 --> 00:02:17,852
+Bu gemiyi uçururken, çatışmada ya da yarışta
+
+36
+00:02:18,092 --> 00:02:22,092
+tamamen kendini kaptırıyorsun
+ve her şey çok sezgisel.
+
+37
+00:02:22,452 --> 00:02:27,012
+En sevdiğim yanlarından biri,
+gövdesine bu kadar çok şey sığması
+
+38
+00:02:27,052 --> 00:02:29,692
+ve kapakların açılıp
+component'leri göstermesi.
+
+39
+00:02:29,732 --> 00:02:33,452
+Ekibin her şeyi o şasiye
+sığdırabilmesi gerçek bir sanat eseri.
+
+40
+00:02:34,932 --> 00:02:38,052
+Şaside biraz da distortion'a
+dayanıklı kaplama var,
+
+41
+00:02:38,092 --> 00:02:41,974
+bu da böyle bir gemiyle çatışmada
+daha uzun süre kalmanı sağlıyor.
+
+42
+00:02:44,612 --> 00:02:48,862
+Loadout'unda dört size 2 silah ve
+iki size 2 missile hardpoint var.
+
+43
+00:02:49,332 --> 00:02:53,092
+Yani en saldırgan silah paketi olmayabilir,
+
+44
+00:02:53,132 --> 00:02:55,972
+ama boyutu ve hızı bunu telafi ediyor.
+
+45
+00:02:56,012 --> 00:02:58,772
+Çok inatçı, küçük bir fighter.
+
+46
+00:02:59,792 --> 00:03:03,732
+Çatışma boyunca kullanabileceğin
+artıları ve eksileri olacak.
+
+47
+00:03:03,812 --> 00:03:06,492
+Çok hızlı ve tamamen ileri odaklı olacaksın,
+
+48
+00:03:06,652 --> 00:03:11,412
+çatışmada üstünlük kurmak için
+motorlarının tüm enerjisini kullanacaksın.
+
+49
+00:03:12,132 --> 00:03:14,426
+Elbette bunun bir bedeli var, değil mi?
+
+50
+00:03:14,466 --> 00:03:17,532
+Dayanıklılık. Geminin çok atış
+tanklamasını bekleyemezsin,
+
+51
+00:03:17,572 --> 00:03:20,866
+çünkü bu küçük gövdenin hafif
+ve hızlı olması gerekiyor.
+
+52
+00:03:21,772 --> 00:03:24,892
+Interceptor ayarı ileri itkiye odaklanıyor.
+
+53
+00:03:24,932 --> 00:03:27,212
+Yani ileri yönde çok
+yüksek G değerlerin var.
+
+54
+00:03:27,252 --> 00:03:29,332
+Bu sayede mesafeyi hızla kapatıp
+
+55
+00:03:29,492 --> 00:03:32,172
+çatışmaya istediğin gibi
+girip çıkabiliyorsun.
+
+56
+00:03:32,212 --> 00:03:34,692
+Daha genel light fighter ayarına kıyasla
+
+57
+00:03:34,732 --> 00:03:38,412
+bunun karşılığında açısal dönüş
+ve ivmenden biraz veriyorsun.
+
+58
+00:03:41,172 --> 00:03:44,252
+Bu gemi, ne yaptığını bilen
+çok deneyimli pilotlar için,
+
+59
+00:03:44,292 --> 00:03:47,612
+Star Citizen'daki çatışma
+dinamiklerini çok iyi bilenler için.
+
+60
+00:03:47,652 --> 00:03:49,358
+Yeni başlayanlara göre değil.
+
+61
+00:03:49,722 --> 00:03:54,032
+Squadron ekibinden Tom, Origin serisine
+yeni bir şey katarak harika iş çıkardı.
+
+62
+00:03:54,072 --> 00:03:56,992
+Tüm component'leri, iniş takımını
+
+63
+00:03:57,232 --> 00:04:01,952
+ve diğer her şeyi bu kadar zarif
+bir şasiye sığdırmak epey zordu.
+
+64
+00:04:02,112 --> 00:04:04,214
+Tüm ekip harika iş çıkardı.
+
+65
+00:04:04,634 --> 00:04:07,094
+Onu 'verse'te uçarken
+görmeyi iple çekiyorum.
+
+66
+00:04:07,134 --> 00:04:09,414
+Süper sportif, süper havalı görünürken
+
+67
+00:04:09,454 --> 00:04:11,748
+bir yandan da ortalığı havaya uçuracak.
+
+68
+00:04:12,334 --> 00:04:13,974
+Harika bir şey. Hızlı.
+
+69
+00:04:14,214 --> 00:04:16,374
+Üstelik kırmızı, o yüzden seviyorum.
+
+70
+00:04:16,414 --> 00:04:17,414
+Haydi Ferrari!

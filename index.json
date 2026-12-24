@@ -1,9 +1,25 @@
 {
   "version": 1,
   "subtitles": {
+    "78nAhnbLvns": {
+      "file": "subtitles/78nAhnbLvns.tr.srt",
+      "sha256": "2c7cf8132ed59742f7ae64a7d000060cea1b185ab675e3a20dc5471ae556428c"
+    },
+    "TTbwaB1udaI": {
+      "file": "subtitles/TTbwaB1udaI.tr.srt",
+      "sha256": "95d8a3044d8ffc68c9f77288da05a18b41084796121bb55228d9b2feb3df3080"
+    },
+    "Tho2qES1ZJ0": {
+      "file": "subtitles/Tho2qES1ZJ0.tr.srt",
+      "sha256": "05fac6d6d3b0f101f76569acd5ebd4a387d8bdb7e7f2f7c6245fb3a2932ae133"
+    },
     "m_tukTfU-pk": {
       "file": "subtitles/m_tukTfU-pk.tr.srt",
       "sha256": "0440cac8f61091361e3ba040c756701eef2eb6245541ea85636fc3b4e67b1b9d"
+    },
+    "tA_WeaJbqmg": {
+      "file": "subtitles/tA_WeaJbqmg.tr.srt",
+      "sha256": "fc2a63c4cd039e59a86e534d9d4f3b4086f9c29215bb8e06776a3ee4e0e12f93"
     }
   }
 }
