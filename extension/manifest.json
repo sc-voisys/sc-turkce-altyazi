@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "SC Türkçe Altyazı",
+  "version": "1.0.0",
+  "description": "YouTube'daki Star Citizen videolarına topluluk yapımı Türkçe altyazı ekler. Resmî bir CIG ürünü değildir.",
+  "minimum_chrome_version": "111",
+  "permissions": ["storage"],
+  "host_permissions": ["https://raw.githubusercontent.com/sc-voisys/sc-turkce-altyazi/*"],
+  "background": { "service_worker": "src/background.js", "type": "module" },
+  "content_scripts": [
+    {
+      "matches": ["https://www.youtube.com/*"],
+      "js": ["src/core.js", "src/content.js"],
+      "css": ["src/content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": { "default_popup": "popup.html", "default_title": "SC Türkçe Altyazı" },
+  "icons": { "16": "icons/16.png", "48": "icons/48.png", "128": "icons/128.png" }
+}

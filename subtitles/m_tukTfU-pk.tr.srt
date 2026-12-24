@@ -1,0 +1,1175 @@
+﻿1
+00:00:00,379 --> 00:00:04,580
+5.0 yalnızca yeni bir gezegen demek değil.
+
+2
+00:00:04,699 --> 00:00:11,860
+5.0'ı asıl önemli kılan sihir, o
+gezegenin nasıl yaratıldığında yatıyor.
+
+3
+00:00:22,000 --> 00:00:25,419
+Star Citizen'da amaç hep sınırları zorlamak,
+
+4
+00:00:25,459 --> 00:00:30,220
+deneyimi geliştiren içerikler ve
+özellikler eklediğimizden emin olmak.
+
+5
+00:00:30,620 --> 00:00:36,699
+Çok heyecan verici, çünkü pek çok
+stüdyonun denemeye bile fırsat bulamadığı
+
+6
+00:00:36,819 --> 00:00:40,579
+bir hedef için teknoloji
+geliştirme şansımız var.
+
+7
+00:00:42,779 --> 00:00:44,897
+5.0'ın temelleri yıllar önce atıldı.
+
+8
+00:00:45,259 --> 00:00:49,579
+Herkesin tutkulu ve yetenekli olduğu,
+harika işler başarmak istediği bir yerde
+
+9
+00:00:49,619 --> 00:00:53,779
+mesele asla ne yapmak istediğimiz değil,
+hangi sırayla yapmak istediğimizdir.
+
+10
+00:00:53,819 --> 00:00:56,859
+Neden yapamıyoruz? Bazen cevap şu olurdu:
+
+11
+00:00:56,939 --> 00:01:00,219
+"Bu gerçekten zor. Bunu yapacak
+teknolojiyi henüz çözemedik."
+
+12
+00:01:00,259 --> 00:01:04,219
+Bunların hepsi sonuçta çözülebilecek şeyler.
+
+13
+00:01:07,019 --> 00:01:08,607
+Ben hep "Ya olursa?" derim.
+
+14
+00:01:25,639 --> 00:01:28,280
+Yani 5.0 sadece bir patch'ten ibaret değil.
+
+15
+00:01:28,760 --> 00:01:34,400
+İlk gezegenimizi yaptığımızdan
+beri hayalini kurduğumuz
+
+16
+00:01:34,919 --> 00:01:37,360
+araçların ve teknolojilerin birleşimi.
+
+17
+00:01:40,860 --> 00:01:44,279
+Çoğu stüdyo, özellikle de geçmişte
+çalıştıklarımdan bazıları,
+
+18
+00:01:44,319 --> 00:01:48,280
+bu kadar ileri, bu kapsam ve büyüklükte
+
+19
+00:01:48,320 --> 00:01:50,960
+bir teknoloji üzerinde çalışma
+fırsatı bile bulamazdı.
+
+20
+00:01:51,000 --> 00:01:56,720
+Bence bu, Cloud Imperium'un
+gerçekten faydasını gördüğü bir şey.
+
+21
+00:01:56,839 --> 00:02:00,292
+Bunu da ancak bugün bulunduğumuz
+yere gelmemizi sağlayan
+
+22
+00:02:00,562 --> 00:02:02,621
+topluluğun desteğiyle başarabildik.
+
+23
+00:02:03,412 --> 00:02:06,692
+Karşılaştığımız ve aşmakta
+olduğumuz zorluk şu:
+
+24
+00:02:06,892 --> 00:02:12,892
+Gezegenin büyük kısmı aslında birbiriyle
+çarpışan veri yığınlarından oluşuyor.
+
+25
+00:02:13,012 --> 00:02:16,292
+Hedeflediğimiz detay seviyesiyle
+bu tamamen benzersiz.
+
+26
+00:02:17,972 --> 00:02:20,772
+Daha önce yaptığımız tüm gezegenlerde
+
+27
+00:02:20,892 --> 00:02:22,972
+ya da tüm lokasyonlarda,
+
+28
+00:02:23,212 --> 00:02:26,092
+bu lokasyonları inşa eden
+sanatçı ekiplerimiz vardı;
+
+29
+00:02:26,132 --> 00:02:27,652
+yerleştiren de onlardı.
+
+30
+00:02:27,972 --> 00:02:31,282
+Gezegen ekibimiz araziyi değiştirmek
+
+31
+00:02:31,322 --> 00:02:32,772
+ya da yeniden üretmek isterse
+
+32
+00:02:32,812 --> 00:02:37,212
+tüm sanatçıların geri dönüp
+lokasyonlarını tekrar yerleştirmesi,
+
+33
+00:02:37,252 --> 00:02:40,292
+konumun hâlâ geçerli,
+
+34
+00:02:40,332 --> 00:02:43,392
+arazinin hâlâ doğru olduğundan
+emin olması gerekiyordu.
+
+35
+00:02:43,432 --> 00:02:48,432
+Şimdi Starchitect, Planet Tech
+V5 ve tüm Genesis paketiyle
+
+36
+00:02:48,592 --> 00:02:52,474
+bütün bu lokasyonları otomatik
+olarak yeniden yerleştirebiliyoruz.
+
+37
+00:03:00,712 --> 00:03:07,112
+Genesis, kendiliğinden
+ortaya çıkan ve veriye dayalı
+
+38
+00:03:07,152 --> 00:03:09,992
+en zengin ve anlamlı gezegen
+biome'larını yaratacak.
+
+39
+00:03:10,032 --> 00:03:13,472
+Starchitect de aynı veri
+setlerine bağlanıyor,
+
+40
+00:03:13,832 --> 00:03:18,872
+ama bize geniş ölçekte POI'ler
+oluşturma imkânı verecek.
+
+41
+00:03:19,472 --> 00:03:22,692
+Bu POI'ler, içinde bulundukları
+biome'a göre şekilleniyor,
+
+42
+00:03:22,732 --> 00:03:27,172
+gezegendeki diğer POI'lerle
+ilişkilerine göre de.
+
+43
+00:03:27,332 --> 00:03:31,812
+Bu da birbirini besleyen ve
+gezegenin öğelerine bağlanan
+
+44
+00:03:32,732 --> 00:03:36,452
+bir gameplay ağı örebileceğimiz
+anlamına geliyor.
+
+45
+00:03:37,292 --> 00:03:41,972
+İlk POI'yi yapma şeklimizden
+bugüne baktığımızda,
+
+46
+00:03:42,452 --> 00:03:46,092
+inşa etme biçimimiz açısından
+bu devasa bir sıçrama.
+
+47
+00:03:47,612 --> 00:03:49,892
+İçeriği gerçekten üretmek açısından
+
+48
+00:03:50,092 --> 00:03:52,972
+geriye kalan en büyük teknoloji parçası bu,
+
+49
+00:03:53,212 --> 00:03:55,612
+çünkü bize o ölçeklenebilirliği sağlıyor.
+
+50
+00:03:55,652 --> 00:03:58,732
+Yalnızca küçük bir lokasyon
+yerine koca bir evreni
+
+51
+00:03:58,972 --> 00:04:02,560
+oluşturup doldurmamızı sağlayan
+modüler asset'ler üretiyoruz.
+
+52
+00:04:03,614 --> 00:04:06,294
+Yani 5.0 ile yaptığımız şey şu:
+
+53
+00:04:06,334 --> 00:04:09,334
+dynamic server meshing'in
+ilk sürümünü sunuyoruz,
+
+54
+00:04:09,374 --> 00:04:11,550
+Genesis'i ve Starchitect'i sunuyoruz,
+
+55
+00:04:11,834 --> 00:04:13,934
+AI Population Manager'ımızı sunuyoruz.
+
+56
+00:04:13,974 --> 00:04:17,444
+Bunların hepsi oldukça
+büyük teknoloji parçaları
+
+57
+00:04:17,484 --> 00:04:22,054
+ve Star Citizen'ın hissini kökten
+değiştireceklerine inanıyorum.
+
+58
+00:04:22,734 --> 00:04:25,974
+Böyle bir teknoloji üzerinde
+çalışmanın asıl zorluğu,
+
+59
+00:04:26,014 --> 00:04:29,574
+çok çeşitli disiplinleri kapsaması.
+
+60
+00:04:30,294 --> 00:04:34,574
+Gerçekten görkemli bir şey yaratmak
+için hepsini bir araya getirmek
+
+61
+00:04:36,174 --> 00:04:41,094
+zor ama bizim için inanılmaz
+tatmin edici bir uğraş.
+
+62
+00:04:44,934 --> 00:04:47,014
+Ekip yaptığı işle çok gurur duyabilir.
+
+63
+00:04:47,054 --> 00:04:50,014
+Genesis'te alabileceğiniz her kare,
+
+64
+00:04:50,334 --> 00:04:54,854
+sadece çok küçük bir alana
+odaklanmış başka bir oyunun,
+
+65
+00:04:54,894 --> 00:04:58,254
+güzel görünsün diye sanatçıların ter döktüğü
+
+66
+00:04:58,294 --> 00:05:01,214
+ve asset'lerini özenle
+hazırladığı bir karesi gibi.
+
+67
+00:05:01,254 --> 00:05:06,134
+Böyle bir gezegenin her yerinde
+
+68
+00:05:06,294 --> 00:05:10,294
+karelerin bu kadar iyi
+görünmesi inanılmaz bir başarı.
+
+69
+00:05:15,294 --> 00:05:19,054
+V4 gezegenlerinde, gerçek hayat
+kurallarına benzetmeye çalıştığımız
+
+70
+00:05:19,094 --> 00:05:25,254
+bazı soyut kurallara göre bir
+şeyler spawn ediyorduk aslında.
+
+71
+00:05:25,834 --> 00:05:29,234
+V4 için içerik hazırlama yöntemiyle
+
+72
+00:05:29,274 --> 00:05:32,354
+gidebileceğimiz yerin sonuna gelmiştik.
+
+73
+00:05:32,394 --> 00:05:34,154
+Ama daha fazlasını istiyorduk.
+
+74
+00:05:34,194 --> 00:05:38,314
+Kendi başına ayakta duran, kendi
+içinde çeşitlilik barındıran
+
+75
+00:05:38,354 --> 00:05:40,119
+karmaşık biome'lar istiyorduk.
+
+76
+00:05:40,394 --> 00:05:44,954
+V4, Star Citizen'da son
+birkaç yıldır çalışan sürüm.
+
+77
+00:05:44,994 --> 00:05:48,474
+V5, yani Genesis dediğimiz
+şey ise bir sonraki seviye
+
+78
+00:05:48,514 --> 00:05:52,314
+ve daha önce yaptıklarımıza
+göre katbekat ileri bir adım.
+
+79
+00:06:07,635 --> 00:06:10,435
+Genesis yalnızca görsel
+bir kalite artışı değil,
+
+80
+00:06:10,475 --> 00:06:14,875
+aynı zamanda daha gerçekçi bir gelişme:
+
+81
+00:06:14,915 --> 00:06:17,562
+dağların nerede olduğu,
+suyun nereden aktığı,
+
+82
+00:06:17,755 --> 00:06:20,595
+yamaç molozunun, bitki örtüsünün yeri
+
+83
+00:06:20,975 --> 00:06:22,715
+ve bunların arkasındaki sistem.
+
+84
+00:06:22,755 --> 00:06:26,795
+Yani daha sürükleyici, dünyayla
+daha iç içe hissettirmeli.
+
+85
+00:06:27,155 --> 00:06:29,555
+V5, gezegeni yeni bir yöntemle inşa ediyor.
+
+86
+00:06:29,595 --> 00:06:33,555
+Bir şeyler yaratıyor, bir araya
+getiriyor ve ne olacağına bakıyor;
+
+87
+00:06:33,635 --> 00:06:37,555
+gezegendeki olası her durumu
+tek tek tarif etmiyor.
+
+88
+00:06:37,595 --> 00:06:39,195
+Olası her durumu tarif ederseniz
+
+89
+00:06:39,235 --> 00:06:41,595
+tarif edebildiğiniz
+kadarıyla sınırlı kalırsınız.
+
+90
+00:06:41,635 --> 00:06:45,164
+Bunun yerine, şeylerin nasıl
+tepki verdiğini tarif ederseniz
+
+91
+00:06:45,675 --> 00:06:48,355
+sonsuz farklı şekilde tepki verirler.
+
+92
+00:06:48,915 --> 00:06:52,035
+Artık gezegen hakkında çok
+daha fazla bilgiye sahibiz.
+
+93
+00:06:52,075 --> 00:06:55,315
+Yerde durduğunuzda toprağın
+derinliğini biliyoruz,
+
+94
+00:06:55,355 --> 00:06:59,035
+toprağın türünü, o bölgenin
+jeolojisini biliyoruz,
+
+95
+00:06:59,075 --> 00:07:02,075
+yıllık yağış miktarını biliyoruz,
+
+96
+00:07:02,115 --> 00:07:05,875
+bulunduğunuz yerdeki geçmiş
+ve güncel erozyonu biliyoruz.
+
+97
+00:07:06,275 --> 00:07:09,115
+Bütün bunlar, keşfedilecek çok daha gerçekçi
+
+98
+00:07:09,515 --> 00:07:12,044
+hissettiren ve görünen bir dünya yaratıyor.
+
+99
+00:07:14,195 --> 00:07:16,515
+Sonuçta artık elimizde Genesis var.
+
+100
+00:07:16,595 --> 00:07:21,955
+Genesis doğal dünyanın
+inandırıcılığı için neyse
+
+101
+00:07:23,065 --> 00:07:26,795
+Starchitect de insan yapımı
+dünya için aynı anlayış.
+
+102
+00:07:27,475 --> 00:07:32,155
+Rich ve Chris'in istediği
+çeşitlilik seviyesine ulaşmamız için
+
+103
+00:07:33,235 --> 00:07:35,195
+bize güç katacak bir şeye
+
+104
+00:07:36,075 --> 00:07:38,315
+ihtiyacımız olduğu kafamda hep çok netti.
+
+105
+00:07:38,355 --> 00:07:42,715
+Starchitect bu yüzden hep
+listemizin başındaydı.
+
+106
+00:07:42,955 --> 00:07:46,755
+Geçmişte, yerleştirdiğimiz her lokasyon için
+
+107
+00:07:47,115 --> 00:07:50,715
+bir sanatçının gezegendeki
+o noktaya bizzat gidip
+
+108
+00:07:50,755 --> 00:07:53,235
+araziyi keşfetmesi
+gerekiyordu. "Burası uygun mu?
+
+109
+00:07:53,275 --> 00:07:55,395
+Güneş doğru açıyla mı geçiyor?"
+
+110
+00:07:56,035 --> 00:07:59,155
+Sonra da object container'ı
+gezegene bırakması.
+
+111
+00:07:59,195 --> 00:08:03,355
+Yeni bir lokasyon istediğiniz her
+seferde bunu tekrarlıyorsunuz.
+
+112
+00:08:03,435 --> 00:08:05,317
+Bir şeyin değişmesi gerekirse de
+
+113
+00:08:05,357 --> 00:08:08,537
+her lokasyona tek tek gidip
+elle değiştirmemiz gerekiyor.
+
+114
+00:08:08,577 --> 00:08:13,297
+Bu, nispeten küçük bir ekip
+için devasa bir bakım yükü.
+
+115
+00:08:13,777 --> 00:08:16,417
+Starchitect temelde bunu ortadan kaldırıyor.
+
+116
+00:08:16,577 --> 00:08:20,497
+Starchitect'te ona sadece
+o lokasyonu veriyoruz.
+
+117
+00:08:21,337 --> 00:08:22,808
+Biz bunlara tile diyoruz.
+
+118
+00:08:23,817 --> 00:08:25,537
+Tile'lar bizim malzemelerimiz.
+
+119
+00:08:25,577 --> 00:08:28,257
+Zamanımızı ve enerjimizi oraya harcıyoruz.
+
+120
+00:08:28,577 --> 00:08:31,857
+Görünüşü, oynanışı,
+içindeki gameplay öğeleri...
+
+121
+00:08:32,537 --> 00:08:34,816
+Detaylara gösterdiğimiz özen orada.
+
+122
+00:08:35,577 --> 00:08:39,337
+Gördüğünüz şey de temelde bu malzemelerin
+
+123
+00:08:40,456 --> 00:08:42,496
+birleşme ve iletişim kuralları.
+
+124
+00:08:44,077 --> 00:08:46,717
+Starchitect'in sonuçlarında çok hoş olan şu:
+
+125
+00:08:46,757 --> 00:08:50,237
+Bir lokasyondayken bir
+diğerini görebiliyorsunuz;
+
+126
+00:08:50,277 --> 00:08:54,117
+hemen tepenin öbür tarafında
+ya da ileride, ormanın içinde.
+
+127
+00:08:54,157 --> 00:08:56,117
+O lokasyon sizi kendine çekiyor.
+
+128
+00:08:56,157 --> 00:09:00,037
+Etrafa bakındıkça sizi ilerleten o
+hoş ekmek kırıntısı etkisi oluşuyor.
+
+129
+00:09:00,077 --> 00:09:07,157
+Starchitect ile orayı canlı ve içinde
+yaşanılan bir yer gibi hissettirebiliyoruz.
+
+130
+00:09:26,377 --> 00:09:28,906
+Ama gezegenlerde olduğu gibi, bunun tamamen
+
+131
+00:09:28,946 --> 00:09:32,337
+algoritmalara, denklemlere ya da
+yapay zekâya dayanmasını istemedik.
+
+132
+00:09:32,377 --> 00:09:35,177
+Bunların nasıl gerçekleştiği üzerinde
+
+133
+00:09:35,217 --> 00:09:36,657
+doğrudan kontrol istedik.
+
+134
+00:09:36,697 --> 00:09:39,737
+İncelemelerimin çoğu, ekibi kural setleri ve
+
+135
+00:09:39,777 --> 00:09:41,977
+lokasyonların kuruluşu konusunda zorlamaktı:
+
+136
+00:09:42,017 --> 00:09:44,297
+"Bu inandırıcı bir lokasyon mu?
+
+137
+00:09:44,697 --> 00:09:46,857
+Eğlenceli bir gameplay deneyimi mi?
+
+138
+00:09:46,937 --> 00:09:49,657
+Burada keyifli FPS combat
+olur mu? Ya hauling?
+
+139
+00:09:49,697 --> 00:09:54,297
+Büyük container'ları teslim etmem gereken
+freight elevator'lara sokabilir miyim?"
+
+140
+00:09:54,337 --> 00:09:56,697
+Bütün iş bunu tekrar tekrar geliştirmekti;
+
+141
+00:09:56,737 --> 00:09:59,697
+aracın, sanatçıların ve level designer'ların
+
+142
+00:10:00,257 --> 00:10:02,728
+gereksinimlerine göre ürettiği lokasyonlar
+
+143
+00:10:03,457 --> 00:10:07,377
+öncekiler kadar iyi ya da
+onlardan daha iyi olsun diye.
+
+144
+00:10:17,538 --> 00:10:22,618
+Population Manager da
+tıpkı Starchitect gibi,
+
+145
+00:10:22,658 --> 00:10:27,298
+oyundaki bazı temel sorunları çözmeye
+yönelik bir girişimin başlangıç noktası.
+
+146
+00:10:27,338 --> 00:10:31,818
+Ama Population Manager'ın asıl
+parladığı nokta dinamik olması.
+
+147
+00:10:32,698 --> 00:10:34,898
+Önceden bunu eklemek isteseydik
+
+148
+00:10:35,138 --> 00:10:39,138
+oyunun en maliyetli alanlarından
+birini aşırı yükleyebilirdik.
+
+149
+00:10:39,378 --> 00:10:42,698
+Bu da performans sorunlarına yol açıyor.
+
+150
+00:10:42,738 --> 00:10:48,418
+Artık göreve özel NPC'lere
+öncelik verebiliyoruz.
+
+151
+00:10:49,618 --> 00:10:55,178
+Başka oyuncularla dolu,
+kalabalık bir lokasyondaysanız
+
+152
+00:10:55,378 --> 00:10:57,898
+o kadar çok NPC gerekmeyecek.
+
+153
+00:10:58,978 --> 00:11:02,778
+Başka oyuncunun olmadığı
+sakin bir lokasyondaysanız da
+
+154
+00:11:02,938 --> 00:11:06,458
+oldukça zengin bir NPC
+deneyimi yaşayacaksınız.
+
+155
+00:11:06,658 --> 00:11:09,138
+Vanduul yetmiyormuş gibi,
+
+156
+00:11:09,178 --> 00:11:11,649
+bir de birbirini öldürmeye uğraşanlar var.
+
+157
+00:11:12,818 --> 00:11:16,658
+Kısacası yaşayan, nefes alan
+bir yerde gibi hissettiriyor.
+
+158
+00:11:20,738 --> 00:11:27,658
+Bu patch'te oyuncuların toplanacağı
+hotspot'lar yaratmaya çalıştık.
+
+159
+00:11:28,418 --> 00:11:31,498
+Artık bir hub lokasyonuna gidip
+
+160
+00:11:32,058 --> 00:11:36,338
+sizi o lokasyonda tutan gameplay
+loop'lara girebilirsiniz.
+
+161
+00:11:37,218 --> 00:11:41,277
+Gezegenin öbür ucuna ya da dışına
+götüren bir contract alabilirsiniz.
+
+162
+00:11:41,438 --> 00:11:45,998
+Ama daha önemlisi, artık bu alanın
+içinde kalarak da oynayabilirsiniz.
+
+163
+00:11:46,278 --> 00:11:49,838
+Bu hub and spoke yapısı
+ve merkeze geri dönüş
+
+164
+00:11:50,078 --> 00:11:53,358
+daha önce sunmadığımız bir fırsat yaratıyor.
+
+165
+00:11:57,038 --> 00:11:59,478
+Nyx 1, Planet Tech V5 için
+
+166
+00:11:59,518 --> 00:12:02,438
+geliştirdiğimiz tüm teknolojiyi
+
+167
+00:12:02,998 --> 00:12:08,878
+gerçekten yayınlanabilir bir gezegende
+kullanma yönündeki ilk denememiz.
+
+168
+00:12:09,238 --> 00:12:13,819
+Teoride çözülmüş sorunlara
+çözümleri gerçekten uygulayıp
+
+169
+00:12:14,379 --> 00:12:16,939
+ortaya nihai bir gezegen çıkarmak.
+
+170
+00:12:16,979 --> 00:12:22,059
+Umarım Nyx'e indiğinizde ya
+da Nyx'e doğru uçtuğunuzda
+
+171
+00:12:22,099 --> 00:12:26,019
+aradığınız o hayranlık hissini yaşarsınız.
+
+172
+00:12:26,059 --> 00:12:28,259
+"Aman Tanrım, her yere gidebilirim!"
+
+173
+00:12:28,299 --> 00:12:31,659
+Sanki yeni bir dünyaya
+ilk kez adım atmak gibi.
+
+174
+00:12:31,699 --> 00:12:35,099
+Yaşamalarını istediğim şey gerçekten bu.
+
+175
+00:12:35,139 --> 00:12:37,339
+Bence yaşayacaklar da.
+
+176
+00:12:41,459 --> 00:12:44,283
+Ama o gezegeni birkaç kez
+ziyaret ettikten sonra
+
+177
+00:12:44,579 --> 00:12:48,339
+bu deneyimleri değiştirecek
+bir değişkenlik istersiniz;
+
+178
+00:12:48,499 --> 00:12:51,259
+bunu da dinamik hava durumu sağlayacak.
+
+179
+00:13:45,279 --> 00:13:47,519
+Şu an Nyx 1'de, editördeyim;
+
+180
+00:13:47,559 --> 00:13:50,735
+üzerinde çalıştığım hava
+efektlerini kontrol ediyorum:
+
+181
+00:13:50,959 --> 00:13:54,399
+yağmur, kar, yer fırtınaları,
+rüzgâr, şimşek...
+
+182
+00:13:54,439 --> 00:13:56,792
+Hepsi beklendiği gibi mi, ona bakıyorum.
+
+183
+00:13:56,959 --> 00:14:01,399
+Bunu, günün saatini değiştirmemi sağlayan
+
+184
+00:14:01,559 --> 00:14:03,759
+Sun Dial editörüyle yapıyoruz.
+
+185
+00:14:03,799 --> 00:14:07,359
+Bulut animasyonu da günün
+saatiyle birlikte değişiyor.
+
+186
+00:14:07,399 --> 00:14:11,679
+Böylece az önce güzel, açık
+bir günün yaşandığı aynı yerde
+
+187
+00:14:11,959 --> 00:14:15,009
+şimdi sağanak yağdığını hemen görebiliyorum.
+
+188
+00:14:15,661 --> 00:14:19,701
+Nyx 1'e dönersek, çok dinamik.
+Olup biten çok şey var.
+
+189
+00:14:19,741 --> 00:14:21,861
+Bir sürü parametre ve değişken var.
+
+190
+00:14:22,581 --> 00:14:24,781
+Hepsini kafada oturtmak epey zor.
+
+191
+00:14:25,501 --> 00:14:28,861
+Burada karlı bir bölgeye
+geçtim. Az önce yağmur yağıyordu
+
+192
+00:14:29,461 --> 00:14:33,261
+ama burada koşullar kara uygun,
+o yüzden şimdi kar yağacak.
+
+193
+00:14:33,581 --> 00:14:36,941
+Burada özellikle karın, rüzgârla birlikte
+
+194
+00:14:36,981 --> 00:14:38,510
+doğru yağdığına bakıyorum.
+
+195
+00:14:38,801 --> 00:14:41,781
+Bazen biraz ileri de atlayabiliyorum.
+
+196
+00:14:41,881 --> 00:14:44,701
+Burada havanın çok daha
+bulutlu olduğunu görüyorum,
+
+197
+00:14:44,741 --> 00:14:47,301
+o yüzden daha yoğun kar bekliyorum.
+
+198
+00:14:47,781 --> 00:14:50,301
+İşte, şimdi bir şimşek çaktı.
+
+199
+00:14:51,021 --> 00:14:55,781
+Bu sürüm için yaptığımız hava durumunun
+geldiği noktadan çok memnunum.
+
+200
+00:14:55,821 --> 00:15:00,261
+Bence Nyx 1'in kalitesine
+gerçekten yakışan bir standartta,
+
+201
+00:15:00,301 --> 00:15:05,061
+çünkü yeni Planet Tech zaten
+başlı başına inanılmaz.
+
+202
+00:15:05,101 --> 00:15:08,941
+Ben de hava durumu çalışmamızın
+buna ayak uydurmasını
+
+203
+00:15:08,981 --> 00:15:13,941
+ve Nyx 1'in yüksek kalitesine
+denk olmasını istedim.
+
+204
+00:15:16,001 --> 00:15:17,821
+Önceki her sürümde
+
+205
+00:15:17,901 --> 00:15:24,101
+sunucu dağılımı için elle bir territory
+config tanımlamamız gerekiyordu.
+
+206
+00:15:24,661 --> 00:15:28,861
+Önceden ayrıntı düzeyimiz
+gezegen bazındaydı.
+
+207
+00:15:28,901 --> 00:15:32,291
+Yani bir gezegenle asla
+iki sunucu ilgilenemezdi.
+
+208
+00:15:32,331 --> 00:15:36,661
+Tek sunucu vardı; normalde
+bir gezegenle uydularını,
+
+209
+00:15:36,701 --> 00:15:39,221
+belki çevresindeki uzayı da kapsardı.
+
+210
+00:15:39,281 --> 00:15:42,841
+Nyx 1 gibi bir yerde ise durum şu:
+
+211
+00:15:42,881 --> 00:15:47,201
+"Herkesi oraya, gezegenin
+dört bir yanına göndereceğiz."
+
+212
+00:15:47,241 --> 00:15:52,241
+Bu yüzden gezegeni bölme şeklimizin
+kökten değişmesi gerekiyordu.
+
+213
+00:15:52,521 --> 00:15:56,761
+5.0'da eklenen tüm
+Starchitect lokasyonlarıyla
+
+214
+00:15:56,801 --> 00:16:00,041
+daha yüksek içerik yoğunluğu hedefliyoruz
+
+215
+00:16:00,841 --> 00:16:03,191
+ve bu bir sorun. Çünkü artık...
+
+216
+00:16:03,231 --> 00:16:06,081
+Sunucunun işleyebileceklerinin
+bir sınırı var:
+
+217
+00:16:06,121 --> 00:16:09,961
+kaç entity yükleyebileceği, aynı
+anda kaç oyuncu barındırabileceği...
+
+218
+00:16:10,001 --> 00:16:14,361
+Nyx 1'in tamamı tek sunucuda
+olsaydı sorun çıkacağını biliyorduk.
+
+219
+00:16:14,401 --> 00:16:15,561
+Bunu çözmemiz gerekti.
+
+220
+00:16:15,601 --> 00:16:19,182
+Planetary subdivision
+sayesinde gezegenin bölgelerine
+
+221
+00:16:19,942 --> 00:16:23,862
+server meshing territory'leri
+atayabiliyoruz.
+
+222
+00:16:23,942 --> 00:16:29,262
+Bana göre işin o kısmı
+Benoit'nın kara büyüsü.
+
+223
+00:16:29,302 --> 00:16:31,382
+Muhteşemliğin kara kutusu.
+
+224
+00:16:31,502 --> 00:16:36,942
+İdeal olarak, server meshing'de
+olduğu gibi, çalışıyorsa görünmezdir.
+
+225
+00:16:36,982 --> 00:16:39,542
+Bu dev dünyanın parçası hissedersiniz.
+
+226
+00:16:39,942 --> 00:16:44,942
+Farklı lokasyonlara gider ama sunucu
+geçişini fark etmezsiniz bile;
+
+227
+00:16:45,022 --> 00:16:49,982
+sunucular arasında physics grid
+sorunları falan da hissetmezsiniz.
+
+228
+00:16:50,022 --> 00:16:53,662
+Hedefimiz bu: teknolojinin
+tamamen görünmez olması.
+
+229
+00:16:54,392 --> 00:16:56,762
+5.0'da güzel manzaralar ve lokasyonlarla
+
+230
+00:16:56,842 --> 00:16:59,922
+manşetleri Starchitect ve Genesis alabilir.
+
+231
+00:17:00,322 --> 00:17:04,002
+Ama server meshing'in bir sonraki
+evrimi olmadan var olamazlardı.
+
+232
+00:17:04,042 --> 00:17:08,442
+Tüm oyuncuları o merkezî lokasyonlarda
+bir araya getirmemizi sağlayan o.
+
+233
+00:17:08,881 --> 00:17:10,642
+Üçünü bir araya getirdiğinizde
+
+234
+00:17:10,682 --> 00:17:14,682
+5.0'ın dönüşeceği şeyin
+asıl büyüsü ortaya çıkıyor.
+
+235
+00:17:21,702 --> 00:17:26,962
+Population Manager, Starchitect ve Genesis;
+
+236
+00:17:27,402 --> 00:17:30,082
+bu teknolojiler bir araya gelerek
+
+237
+00:17:30,122 --> 00:17:34,522
+hedeflediğimiz o dinamik deneyimi yaratıyor.
+
+238
+00:17:35,002 --> 00:17:38,722
+Oyunculara, yalnızca bulundukları yerden
+
+239
+00:17:38,922 --> 00:17:42,157
+daha büyük bir şeyin parçası
+olduklarını hissettiriyor.
+
+240
+00:17:43,122 --> 00:17:45,562
+Bence Star Citizen'ı özel kılan,
+
+241
+00:17:45,802 --> 00:17:49,762
+her alanda iddiamızı yüksek tutmamız:
+
+242
+00:17:49,962 --> 00:17:54,082
+networking, grafik, gameplay, simülasyon.
+
+243
+00:17:54,482 --> 00:17:58,042
+Bizi sektördeki diğer
+ürünlerden ayıran da bu.
+
+244
+00:17:58,642 --> 00:18:03,562
+Geliştirme ve ölçekleme
+biçimimiz artık tamamen farklı.
+
+245
+00:18:03,602 --> 00:18:07,762
+İşleri eskiden yapma şeklimizle
+
+246
+00:18:07,842 --> 00:18:11,042
+bugünkünü karşılaştırınca,
+bambaşka bir seviye.
+
+247
+00:18:12,602 --> 00:18:15,442
+Artık anlatabildiğimiz hikâyeler,
+
+248
+00:18:15,602 --> 00:18:19,762
+lokasyon sayımız sınırlı olduğu için
+
+249
+00:18:19,802 --> 00:18:23,503
+daha önce hiç ulaşamadığımız bir ölçekte.
+
+250
+00:18:24,183 --> 00:18:29,223
+Uçarken, gezegenin hangi
+bölgesinde olduğunuza göre
+
+251
+00:18:29,783 --> 00:18:35,463
+bölgeye özgü gameplay çarpıcı
+biçimde farklı hissettirecek;
+
+252
+00:18:35,583 --> 00:18:38,171
+şu bölgede misiniz, bu bölgede mi, ona göre.
+
+253
+00:18:38,423 --> 00:18:41,063
+Daha önce tam olarak sahip
+olmadığımız şey buydu,
+
+254
+00:18:41,103 --> 00:18:43,783
+bu sistemler üzerinde bu yüzden çalışıyoruz.
+
+255
+00:18:43,903 --> 00:18:46,113
+Benim için Genesis ve Starchitect,
+
+256
+00:18:47,063 --> 00:18:49,983
+beraberinde yaptığımız server
+meshing iyileştirmeleri
+
+257
+00:18:50,023 --> 00:18:54,623
+ve Population Manager, o yolculuğun
+bir sonraki adımını sunuyor.
+
+258
+00:18:55,303 --> 00:18:59,503
+Dediğim gibi, Star Citizen o "forever game";
+
+259
+00:18:59,543 --> 00:19:01,367
+içinde kaybolabileceğiniz oyun.

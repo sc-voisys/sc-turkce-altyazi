@@ -1,0 +1,61 @@
+.sc-subtitle-overlay {
+  container-type: size;
+  position: absolute;
+  inset: 0;
+  z-index: 40;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 0 6% 4%;
+  box-sizing: border-box;
+  pointer-events: none;
+  transition: padding-bottom 0.15s;
+}
+
+.sc-subtitle-overlay[hidden] {
+  display: none;
+}
+
+/* Move above the control bar while it is visible. */
+#movie_player:not(.ytp-autohide) .sc-subtitle-overlay {
+  padding-bottom: max(72px, 4%);
+}
+
+.sc-subtitle-text {
+  padding: 0.15em 0.5em;
+  border-radius: 0.2em;
+  background: rgb(8 8 8 / 75%);
+  color: #fff;
+  font: 500 calc(clamp(12px, 5.2cqh, 54px) * var(--sc-subtitle-scale, 1)) / 1.35 Roboto, Arial, sans-serif;
+  text-align: center;
+  white-space: pre-line;
+}
+
+#movie_player[data-sc-subtitle-active] .ytp-caption-window-container {
+  display: none;
+}
+
+/* YouTube sets the display of its buttons itself, so the label is centred by position. */
+.ytp-button.sc-subtitle-button {
+  position: relative;
+  vertical-align: top;
+}
+
+.sc-subtitle-button span {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 2px 5px;
+  border: 2px solid currentcolor;
+  border-radius: 4px;
+  font: 700 12px / 1 Roboto, Arial, sans-serif;
+  opacity: 0.6;
+}
+
+.sc-subtitle-button[aria-pressed="true"] span {
+  border-color: #fff;
+  background: #fff;
+  color: #111;
+  opacity: 1;
+}
